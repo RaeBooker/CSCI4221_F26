@@ -1,0 +1,32 @@
+Rashaun Booker
+December 1, 2026
+The steps i took in order to make my prototype work
+
+
+I wasnt able to actually get the prototype to show on git hub bit i was able to type step by step how to get it to pop up on your end 
+also with the index.tsx and npx that was asked for 
+
+Project 5 · CSCI 4221 · For Rashaun
+1. Install the tools
+• Node.js, the LTS version, from nodejs.org
+• Git
+• The Expo Go app on your phone/Computer
+2. Download the group repo and create the app
+Open Terminal (Mac) or Command Prompt (Windows). Run these one at a time:
+git clone https://github.com/CSCI4221ASU/Fall26_G2.git
+cd Fall26_G2
+npx create-expo-app@latest roman-numeral-app
+cd roman-numeral-app
+npx expo start
+A QR code shows up. Scan it with Expo Go and the app opens on your phone.
+3. Add the files from the zip
+Unzip the attachment and read START_HERE.md first. Copy the two files from ExpoOverlay/src/
+into your app's src/ folder, keeping the same layout:
+• src/lib/roman.ts does the conversion math
+• src/app/(tabs)/index.tsx is the calculator screen
+Run npx expo start again and the calculator shows up.
+4. Test it
+• 2026 turns into MMXXVI
+• XLII turns into 42
+• VX, 0 or 4000 show an error
+• Clear and Save both work
